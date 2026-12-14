@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="64" viewBox="0 0 260 64">
+  <g>
+  <rect width="64" height="64" rx="12" fill="#0f6b66"/>
+  <path d="M20 17v30M44 17v30M20 32h24" stroke="#ffffff" stroke-width="7" stroke-linecap="square" fill="none"/><path d="M26 50h12l-6 8z" fill="#e8624a"/></g>
+  <text x="76" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800" fill="#14302e">HoxyTV</text>
+  <rect x="186" y="17" width="64" height="30" rx="6" fill="#e8624a"/>
+  <text x="218" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#14302e">IPTV</text>
+</svg>
